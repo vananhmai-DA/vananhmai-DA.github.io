@@ -4,303 +4,726 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Van Anh Mai | Data Analyst Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Van Anh Mai — Data Analytics, Business Intelligence and Financial Analysis."
+  />
+  <title>Van Anh Mai | Data & Business Analytics</title>
   <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    .project-group + .project-group {
+      margin-top: 76px;
+    }
+
+    .project-group-heading {
+      margin-bottom: 28px;
+    }
+
+    .project-group-heading h2 {
+      font-size: clamp(27px, 3.2vw, 36px);
+      letter-spacing: -1.2px;
+    }
+
+    .project-group-heading .section-note {
+      max-width: 350px;
+    }
+
+    @media (max-width: 768px) {
+      .project-group + .project-group {
+        margin-top: 54px;
+      }
+
+      .project-group-heading h2 {
+        font-size: 30px;
+      }
+    }
+  </style>
 </head>
+
+
 <body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="#home" aria-label="Go to homepage">
+        <span class="brand-mark">M.</span>
+        <span class="brand-text">
+          <span class="brand-name">VAN ANH MAI</span>
+          <span class="brand-sub">DATA & BUSINESS ANALYTICS</span>
+        </span>
+      </a>
 
-  <div class="page-frame">
-    <div class="portfolio-card">
-
-      <nav class="navbar">
-        <div class="brand">VAN ANH MAI</div>
-        <div class="nav-links">
-          <a href="#about">About</a>
-          <a href="#focus">Focus</a>
-          <a href="#projects">Projects</a>
-          <a href="#skills">Skills</a>
-          <a href="#contact">Contact</a>
-        </div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a class="nav-cta" href="#contact">Get in touch <span>↗</span></a>
       </nav>
+    </div>
+  </header>
 
-      <!-- HERO -->
-      <section class="hero" id="about">
-        <div class="hero-text">
+  <main>
+    <section class="hero-section" id="home">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            DATA ANALYTICS PORTFOLIO
+          </div>
+
           <h1>
-            I turn complex business data into
-            <span>clear, decision-ready insights.</span>
+            Data analytics grounded in
+            <span>business and finance.</span>
           </h1>
 
-          <p class="hero-summary">
-            I combine SQL, Python, PostgreSQL, and Power BI to transform raw data
-            into structured analysis, uncover performance drivers, develop meaningful
-            KPIs, and build reporting solutions that support business decisions.
+          <p class="hero-lead">
+            I hold a Master of Science in Empirical Economics from the
+            University of Osnabrück, with an academic foundation in Accounting.
+            I work across the data analytics workflow — from data preparation
+            and SQL analysis to Power BI dashboards and predictive models.
           </p>
 
-          <p>
-            With a background in Accounting and Empirical Economics, I bring together
-            quantitative thinking and business understanding to interpret financial
-            and operational performance, identify trends, and translate analytical
-            findings into actionable insights.
+          <p class="hero-support">
+            My particular strength is Financial Analytics: interpreting
+            financial statements, profitability, cash flow, working capital,
+            liquidity and performance KPIs.
           </p>
 
-          <div class="hero-buttons">
-            <a href="#projects" class="btn dark">Explore Projects</a>
-            <a href="https://github.com/vananhmai-DA" target="_blank" class="btn light">GitHub</a>
-            <a href="https://www.linkedin.com/in/vananhmai" target="_blank" class="btn light">LinkedIn</a>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">
+              Explore my projects <span>↘</span>
+            </a>
+            <a
+              class="button button-outline"
+              href="https://www.linkedin.com/in/vananhmai"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn <span>↗</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span>SQL</span>
+            <span>PYTHON</span>
+            <span>POWER BI</span>
+            <span>FINANCIAL ANALYTICS</span>
           </div>
         </div>
 
-        <div class="hero-image">
-          <div class="profile-photo-wrapper">
-            <img src="assets/profile.jpg" alt="Van Anh Mai profile photo" class="profile-photo" />
+        <div class="hero-profile">
+          <div class="profile-frame">
+            <img
+              src="assets/profile.jpg"
+              alt="Portrait of Van Anh Mai"
+              class="profile-photo"
+            />
+            <div class="profile-caption">
+              <span class="caption-index">01 / PROFILE</span>
+              <span>Analytical thinking. Business perspective.</span>
+            </div>
+          </div>
+          <div class="profile-side-note">
+            BASED IN GERMANY · OPEN TO OPPORTUNITIES
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- FOCUS AREAS -->
-      <section class="focus" id="focus">
-        <h2>Focus Areas</h2>
-        <p class="section-intro">
-          I focus on turning business data into structured analysis,
-          reporting dashboards, and machine learning insights.
-        </p>
 
-        <div class="focus-grid">
-          <div class="focus-card">
-            <div class="focus-icon">🗄️</div>
-            <h3>SQL Analytics</h3>
-            <p>Querying, aggregating, and analyzing business data to understand customer behavior, revenue, and performance.</p>
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">SELECTED PROJECTS</div>
+            <h2>Projects by skill area<span class="heading-period">.</span></h2>
           </div>
-
-          <div class="focus-card">
-            <div class="focus-icon">⚙️</div>
-            <h3>Python Data Pipeline</h3>
-            <p>Cleaning, transforming, and preparing raw data into structured datasets for analysis and reporting.</p>
-          </div>
-
-          <div class="focus-card">
-            <div class="focus-icon">📊</div>
-            <h3>Power BI & Reporting</h3>
-            <p>Building dashboards for KPI tracking, financial reporting, business performance monitoring, and management insights.</p>
-          </div>
-
-          <div class="focus-card">
-            <div class="focus-icon">🤖</div>
-            <h3>Machine Learning</h3>
-            <p>Using predictive models for churn prediction, demand forecasting, segmentation, and explainable insights.</p>
-          </div>
+          <p class="section-note">
+            Six practical projects demonstrating core Data Analyst skills,
+            with a particular focus on financial and business performance.
+          </p>
         </div>
-      </section>
 
-      <!-- PROJECTS -->
-      <section class="projects" id="projects">
-        <h2>Projects</h2>
-        <p class="section-intro">
-          Selected projects organized by core data skills: SQL analytics, Python data pipelines,
-          Power BI reporting, and machine learning.
-        </p>
-
-        <!-- SQL & PYTHON -->
+        <!-- GROUP 1: DATA ANALYSIS & DATA PREPARATION -->
         <div class="project-group">
-          <h3 class="group-title">SQL Analytics & Python Data Pipeline</h3>
-
-          <div class="project-grid">
-            <div class="project-card">
-              <div class="project-icon">🗄️</div>
-              <p class="category">SQL • BigQuery</p>
-              <h3>E-commerce Website Performance & Purchase Behavior Analysis</h3>
-              <p>
-                Analyzed ecommerce website performance, customer purchase behavior,
-                conversion, and revenue using SQL and BigQuery.
-              </p>
-              <p><strong>Business focus:</strong> Website performance, customer behavior, conversion, revenue analysis</p>
-              <p><strong>Tools:</strong> SQL, BigQuery</p>
-              <a href="https://github.com/vananhmai-DA/E-commerce-Website-Performance-Purchase-Behavior-Analysis-SQL-BigQuery" target="_blank">View project →</a>
+          <div class="section-heading project-group-heading">
+            <div>
+              <div class="section-kicker">DATA ANALYST SKILL AREA</div>
+              <h2>Data Analysis & Data Preparation<span class="heading-period">.</span></h2>
             </div>
+            <p class="section-note">
+              Querying, exploring, cleaning and structuring data for reliable
+              analysis and reporting.
+            </p>
+          </div>
 
-            <div class="project-card">
-              <div class="project-icon">⚙️</div>
-              <p class="category">Python • PostgreSQL • dbt</p>
-              <h3>End-to-End Python Sales Analytics Pipeline</h3>
-              <p>
-                Built a data pipeline to clean, transform, and structure raw sales data
-                into analytics-ready tables for reporting and dashboard development.
-              </p>
-              <p><strong>Business focus:</strong> Sales performance, reporting automation, analytics workflow</p>
-              <p><strong>Tools:</strong> Python, Pandas, PostgreSQL, dbt, Power BI</p>
-              <a href="https://github.com/vananhmai-DA/End-to-End-Python-sales-analytics-Pipeline" target="_blank">View project →</a>
-            </div>
+          <div class="projects-grid">
+            <!-- PROJECT 01 -->
+            <article class="project-card">
+              <div class="project-visual visual-sql">
+                <div class="visual-top">
+                  <span>01 / SQL & BIGQUERY</span>
+                  <span>DATA EXPLORATION</span>
+                </div>
+                <div class="sql-window">
+                  <div class="window-bar">
+                    <span class="window-dots"><i></i><i></i><i></i></span>
+                    <span>purchase_behavior.sql</span>
+                  </div>
+                  <div class="sql-code">
+                    <p><span class="code-purple">SELECT</span></p>
+                    <p class="code-indent">traffic_source,</p>
+                    <p class="code-indent">COUNT(*) <span class="code-purple">AS</span> sessions,</p>
+                    <p class="code-indent">SUM(revenue) <span class="code-purple">AS</span> revenue</p>
+                    <p><span class="code-purple">FROM</span> ecommerce_data</p>
+                    <p><span class="code-purple">GROUP BY</span> traffic_source;</p>
+                  </div>
+                </div>
+                <div class="visual-caption">FROM RAW DATA TO BUSINESS INSIGHTS</div>
+              </div>
+
+              <div class="project-content">
+                <div class="project-meta">
+                  <span>01</span>
+                  <span>SQL ANALYTICS</span>
+                </div>
+                <h3>E-commerce Website Performance & Purchase Behavior Analysis</h3>
+                <p class="project-description">
+                  Analysis of website performance and customer purchase
+                  behaviour to understand traffic sources, conversion patterns
+                  and revenue contribution.
+                </p>
+                <div class="project-focus">
+                  <span>BUSINESS FOCUS</span>
+                  Website performance, customer behaviour and conversion
+                </div>
+                <div class="project-tools">
+                  <span>SQL</span>
+                  <span>BigQuery</span>
+                  <span>Data Analysis</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/vananhmai-DA/E-commerce-Website-Performance-Purchase-Behavior-Analysis-SQL-BigQuery"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View project on GitHub <span>↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- PROJECT 02 -->
+            <article class="project-card">
+              <div class="project-visual visual-python">
+                <div class="visual-top">
+                  <span>02 / PYTHON PIPELINE</span>
+                  <span>DATA ENGINEERING</span>
+                </div>
+                <div class="pipeline-visual">
+                  <div class="pipeline-node">
+                    <span class="node-number">01</span>
+                    <strong>RAW DATA</strong>
+                    <small>CSV / Source</small>
+                  </div>
+                  <span class="pipeline-arrow">→</span>
+                  <div class="pipeline-node active-node">
+                    <span class="node-number">02</span>
+                    <strong>TRANSFORM</strong>
+                    <small>Python / dbt</small>
+                  </div>
+                  <span class="pipeline-arrow">→</span>
+                  <div class="pipeline-node">
+                    <span class="node-number">03</span>
+                    <strong>REPORT</strong>
+                    <small>Power BI</small>
+                  </div>
+                </div>
+                <div class="pipeline-bars">
+                  <span style="height: 35%"></span>
+                  <span style="height: 55%"></span>
+                  <span style="height: 43%"></span>
+                  <span style="height: 72%"></span>
+                  <span style="height: 62%"></span>
+                  <span style="height: 88%"></span>
+                  <span style="height: 76%"></span>
+                  <span style="height: 100%"></span>
+                </div>
+                <div class="visual-caption">BUILDING A REPEATABLE ANALYTICS WORKFLOW</div>
+              </div>
+
+              <div class="project-content">
+                <div class="project-meta">
+                  <span>02</span>
+                  <span>PYTHON & DATA PIPELINE</span>
+                </div>
+                <h3>End-to-End Python Sales Analytics Pipeline</h3>
+                <p class="project-description">
+                  A data pipeline that cleans, transforms and structures raw
+                  sales data for analysis, database storage and business
+                  intelligence reporting.
+                </p>
+                <div class="project-focus">
+                  <span>BUSINESS FOCUS</span>
+                  Sales data preparation and reporting workflow
+                </div>
+                <div class="project-tools">
+                  <span>Python</span>
+                  <span>Pandas</span>
+                  <span>PostgreSQL</span>
+                  <span>dbt</span>
+                  <span>Power BI</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/vananhmai-DA/End-to-End-Python-sales-analytics-Pipeline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View project on GitHub <span>↗</span>
+                </a>
+              </div>
+            </article>
           </div>
         </div>
 
-        <!-- POWER BI -->
+        <!-- GROUP 2: BI & FINANCIAL ANALYTICS -->
         <div class="project-group">
-          <h3 class="group-title">Power BI, Reporting & Business Intelligence</h3>
-
-          <div class="project-grid">
-            <div class="project-card">
-              <div class="project-icon">📊</div>
-              <p class="category">Python • SQL • PostgreSQL • Power BI</p>
-              <h3>Financial Performance & Data Analytics</h3>
-              <p>
-                Processed and validated six years of financial statement data using
-                Python and PostgreSQL, analyzed financial performance with SQL,
-                and built a six-page Power BI dashboard to present key insights.
-              </p>
-              <p>
-                <strong>Business focus:</strong> Profitability, cash flow, liquidity,
-                working capital, financial risk
-              </p>
-              <p>
-                <strong>Tools:</strong> Python, Pandas, PostgreSQL, SQL, Power BI, DAX
-              </p>
-              <a href="https://github.com/vananhmai-DA/financial-performance-data-analytics" target="_blank">View project →</a>
+          <div class="section-heading project-group-heading">
+            <div>
+              <div class="section-kicker">BUSINESS & FINANCE ANALYTICS</div>
+              <h2>BI, Reporting & Financial Analytics<span class="heading-period">.</span></h2>
             </div>
+            <p class="section-note">
+              Turning financial and operational data into dashboards,
+              performance insights and decision-ready reporting.
+            </p>
+          </div>
 
-            <div class="project-card">
-              <div class="project-icon">📈</div>
-              <p class="category">Power BI • Business Reporting</p>
-              <h3>Financial Performance Dashboard Power BI</h3>
-              <p>
-                Created a Power BI dashboard to monitor financial performance,
-                revenue, cost, profit, and management KPIs.
-              </p>
-              <p><strong>Business focus:</strong> Revenue, cost, profit, variance view, KPI monitoring</p>
-              <p><strong>Tools:</strong> Power BI, DAX, Excel</p>
-              <a href="https://github.com/vananhmai-DA/Financial-performance-dashboard-PowerBI" target="_blank">View project →</a>
-            </div>
+          <div class="projects-grid">
+            <!-- PROJECT 03 -->
+            <article class="project-card">
+              <a
+                class="project-visual visual-dashboard"
+                href="https://github.com/vananhmai-DA/financial-performance-data-analytics"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View Financial Performance and Data Analytics project"
+              >
+                <img
+                  src="assets/01_Executive_Overview.webp"
+                  alt="Executive Overview Power BI dashboard"
+                  class="project-image"
+                />
+                <span class="visual-overlay">03 / POWER BI & FINANCIAL ANALYTICS</span>
+              </a>
+
+              <div class="project-content">
+                <div class="project-meta">
+                  <span>03</span>
+                  <span>FINANCIAL ANALYTICS</span>
+                </div>
+                <h3>Financial Performance & Data Analytics</h3>
+                <p class="project-description">
+                  An end-to-end analytics workflow combining Python ETL,
+                  PostgreSQL, SQL analysis and a six-page Power BI dashboard
+                  to examine financial performance over six years.
+                </p>
+                <div class="project-focus">
+                  <span>BUSINESS FOCUS</span>
+                  Profitability, cash flow, liquidity and financial risk
+                </div>
+                <div class="project-tools">
+                  <span>Python</span>
+                  <span>PostgreSQL</span>
+                  <span>SQL</span>
+                  <span>Power BI</span>
+                  <span>DAX</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/vananhmai-DA/financial-performance-data-analytics"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View project on GitHub <span>↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- PROJECT 04 -->
+            <article class="project-card">
+              <div class="project-visual visual-bi">
+                <div class="visual-top">
+                  <span>04 / POWER BI</span>
+                  <span>PERFORMANCE REPORTING</span>
+                </div>
+                <div class="bi-preview">
+                  <div class="bi-kpis">
+                    <div class="bi-kpi">
+                      <small>REVENUE</small>
+                      <strong>Revenue</strong>
+                      <span>Trend analysis</span>
+                    </div>
+                    <div class="bi-kpi">
+                      <small>PROFIT</small>
+                      <strong>Profit</strong>
+                      <span>Performance review</span>
+                    </div>
+                    <div class="bi-kpi">
+                      <small>MARGIN</small>
+                      <strong>Margin</strong>
+                      <span>Profitability analysis</span>
+                    </div>
+                  </div>
+                  <div class="bi-chart">
+                    <div class="chart-heading">FINANCIAL PERFORMANCE OVER TIME</div>
+                    <div class="chart-bars">
+                      <i style="height: 35%"></i>
+                      <i style="height: 48%"></i>
+                      <i style="height: 42%"></i>
+                      <i style="height: 63%"></i>
+                      <i style="height: 57%"></i>
+                      <i style="height: 77%"></i>
+                      <i style="height: 69%"></i>
+                      <i style="height: 92%"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="visual-caption">MONITORING BUSINESS PERFORMANCE</div>
+              </div>
+
+              <div class="project-content">
+                <div class="project-meta">
+                  <span>04</span>
+                  <span>BUSINESS INTELLIGENCE</span>
+                </div>
+                <h3>Financial Performance Dashboard</h3>
+                <p class="project-description">
+                  An interactive Power BI dashboard designed to monitor
+                  revenue, costs, profitability and management KPIs, with
+                  a focus on performance trends and variance analysis.
+                </p>
+                <div class="project-focus">
+                  <span>BUSINESS FOCUS</span>
+                  Financial KPIs, profitability and variance analysis
+                </div>
+                <div class="project-tools">
+                  <span>Power BI</span>
+                  <span>DAX</span>
+                  <span>Excel</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/vananhmai-DA/Financial-performance-dashboard-PowerBI"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View project on GitHub <span>↗</span>
+                </a>
+              </div>
+            </article>
           </div>
         </div>
 
-        <!-- MACHINE LEARNING -->
+        <!-- GROUP 3: PREDICTIVE ANALYTICS -->
         <div class="project-group">
-          <h3 class="group-title">Machine Learning</h3>
-
-          <div class="project-grid">
-            <div class="project-card">
-              <div class="project-icon">🤖</div>
-              <p class="category">Machine Learning • Churn Prediction</p>
-              <h3>Ecommerce Churn Prediction Machine Learning Pipeline</h3>
-              <p>
-                Built a machine learning pipeline to predict customer churn and identify
-                churn-risk segments for data-driven retention decisions.
-              </p>
-              <p><strong>Business focus:</strong> Customer retention, churn risk, customer segmentation</p>
-              <p><strong>Tools:</strong> Python, Pandas, Scikit-learn, PostgreSQL, dbt</p>
-              <a href="https://github.com/vananhmai-DA/Ecommerce_Churn_Prediction_Machine_Learning_Pipeline" target="_blank">View project →</a>
+          <div class="section-heading project-group-heading">
+            <div>
+              <div class="section-kicker">PREDICTIVE ANALYTICS</div>
+              <h2>Machine Learning & Forecasting<span class="heading-period">.</span></h2>
             </div>
+            <p class="section-note">
+              Applying predictive models to customer behaviour and
+              demand-planning questions.
+            </p>
+          </div>
 
-            <div class="project-card">
-              <div class="project-icon">📦</div>
-              <p class="category">Machine Learning • Forecasting</p>
-              <h3>SKU Sales Forecasting Machine Learning Pipeline</h3>
-              <p>
-                Built a machine learning pipeline to forecast SKU-level sales demand and support
-                inventory planning using historical ecommerce sales data and SHAP explainability.
-              </p>
-              <p><strong>Business focus:</strong> Demand forecasting, inventory planning, model explainability</p>
-              <p><strong>Tools:</strong> Python, Pandas, Scikit-learn, LightGBM, SHAP</p>
-              <a href="https://github.com/vananhmai-DA/SKU_Sales_Forecasting_MachineLearning_Pipeline" target="_blank">View project →</a>
-            </div>
+          <div class="projects-grid">
+            <!-- PROJECT 05 -->
+            <article class="project-card">
+              <div class="project-visual visual-churn">
+                <div class="visual-top">
+                  <span>05 / MACHINE LEARNING</span>
+                  <span>CHURN PREDICTION</span>
+                </div>
+                <div class="churn-preview">
+                  <div class="churn-heading">
+                    <span>CUSTOMER CHURN RISK</span>
+                    <strong>MODEL OUTPUT</strong>
+                  </div>
+                  <div class="churn-metric">
+                    <strong>MODEL</strong>
+                    <span>Illustrative output</span>
+                  </div>
+                  <div class="churn-row">
+                    <span>High risk</span>
+                    <div><i style="width: 78%"></i></div>
+                    <b>High</b>
+                  </div>
+                  <div class="churn-row">
+                    <span>Medium risk</span>
+                    <div><i style="width: 52%"></i></div>
+                    <b>Medium</b>
+                  </div>
+                  <div class="churn-row">
+                    <span>Low risk</span>
+                    <div><i style="width: 24%"></i></div>
+                    <b>Low</b>
+                  </div>
+                  <div class="churn-footer">CUSTOMER SEGMENTATION · RETENTION</div>
+                </div>
+                <div class="visual-caption">IDENTIFYING CUSTOMERS AT RISK</div>
+              </div>
+
+              <div class="project-content">
+                <div class="project-meta">
+                  <span>05</span>
+                  <span>PREDICTIVE ANALYTICS</span>
+                </div>
+                <h3>Ecommerce Churn Prediction Machine Learning Pipeline</h3>
+                <p class="project-description">
+                  A machine learning workflow to identify customer churn risk,
+                  explore customer segments and support data-driven retention
+                  strategies.
+                </p>
+                <div class="project-focus">
+                  <span>BUSINESS FOCUS</span>
+                  Churn risk identification and customer retention
+                </div>
+                <div class="project-tools">
+                  <span>Python</span>
+                  <span>Pandas</span>
+                  <span>Scikit-learn</span>
+                  <span>PostgreSQL</span>
+                  <span>dbt</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/vananhmai-DA/Ecommerce_Churn_Prediction_Machine_Learning_Pipeline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View project on GitHub <span>↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- PROJECT 06 -->
+            <article class="project-card">
+              <div class="project-visual visual-forecast">
+                <div class="visual-top">
+                  <span>06 / MACHINE LEARNING</span>
+                  <span>DEMAND FORECASTING</span>
+                </div>
+                <div class="forecast-preview">
+                  <div class="forecast-title">
+                    <span>SKU DEMAND FORECAST</span>
+                    <span>ACTUAL / PREDICTED</span>
+                  </div>
+                  <svg
+                    class="forecast-chart"
+                    viewBox="0 0 520 210"
+                    role="img"
+                    aria-label="Illustrative actual and predicted demand trend"
+                  >
+                    <defs>
+                      <pattern
+                        id="forecastGrid"
+                        width="52"
+                        height="42"
+                        patternUnits="userSpaceOnUse"
+                      >
+                        <path
+                          d="M 52 0 L 0 0 0 42"
+                          fill="none"
+                          stroke="#35465d"
+                          stroke-width="1"
+                        />
+                      </pattern>
+                    </defs>
+                    <rect width="520" height="210" fill="url(#forecastGrid)" />
+                    <path
+                      d="M0 150 L45 132 L90 143 L135 95 L180 112 L225 80 L270 105 L315 65 L360 84 L405 52"
+                      fill="none"
+                      stroke="#e6c58d"
+                      stroke-width="4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M405 52 L450 63 L495 35"
+                      fill="none"
+                      stroke="#78a9e8"
+                      stroke-width="4"
+                      stroke-dasharray="8 7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <circle cx="405" cy="52" r="5" fill="#e6c58d" />
+                    <circle cx="495" cy="35" r="5" fill="#78a9e8" />
+                  </svg>
+                  <div class="forecast-legend">
+                    <span><i class="legend-actual"></i> Actual demand</span>
+                    <span><i class="legend-predicted"></i> Forecast</span>
+                  </div>
+                </div>
+                <div class="visual-caption">FORECASTING DEMAND AT SKU LEVEL</div>
+              </div>
+
+              <div class="project-content">
+                <div class="project-meta">
+                  <span>06</span>
+                  <span>PREDICTIVE ANALYTICS</span>
+                </div>
+                <h3>SKU Sales Forecasting Machine Learning Pipeline</h3>
+                <p class="project-description">
+                  A forecasting workflow to predict SKU-level demand, explore
+                  model performance and support more informed inventory
+                  planning decisions.
+                </p>
+                <div class="project-focus">
+                  <span>BUSINESS FOCUS</span>
+                  Demand forecasting and inventory planning
+                </div>
+                <div class="project-tools">
+                  <span>Python</span>
+                  <span>Pandas</span>
+                  <span>Scikit-learn</span>
+                  <span>LightGBM</span>
+                  <span>SHAP</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/vananhmai-DA/SKU_Sales_Forecasting_MachineLearning_Pipeline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View project on GitHub <span>↗</span>
+                </a>
+              </div>
+            </article>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- SKILLS -->
-      <section class="skills" id="skills">
-        <h2>Skills</h2>
-        <p class="section-intro">
-          Technical and business skills used across my portfolio projects.
-        </p>
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading skills-heading">
+          <div>
+            <div class="section-kicker">TOOLKIT</div>
+            <h2>Skills & tools<span class="heading-period">.</span></h2>
+          </div>
+          <p class="section-note">
+            A practical analytics toolkit supported by financial and business knowledge.
+          </p>
+        </div>
 
-        <div class="skills-category-grid">
-          <div class="skills-category">
-            <h3>Data Analysis</h3>
-            <div class="skills-list">
+        <div class="skills-grid">
+          <div class="skill-group">
+            <span class="skill-number">01</span>
+            <h3>Data Analysis & Predictive Analytics</h3>
+            <div class="skill-items">
               <span>SQL</span>
-              <span>BigQuery</span>
-              <span>EDA</span>
-              <span>Customer Behavior Analysis</span>
-              <span>Revenue Analysis</span>
-            </div>
-          </div>
-
-          <div class="skills-category">
-            <h3>Python & Data Pipeline</h3>
-            <div class="skills-list">
               <span>Python</span>
               <span>Pandas</span>
-              <span>PostgreSQL</span>
-              <span>dbt</span>
-              <span>Data Cleaning</span>
-            </div>
-          </div>
-
-          <div class="skills-category">
-            <h3>Business Intelligence</h3>
-            <div class="skills-list">
-              <span>Power BI</span>
-              <span>Power Query</span>
-              <span>DAX</span>
-              <span>Excel</span>
-              <span>Pivot Tables</span>
-              <span>KPI Reporting</span>
-              <span>Management Reporting</span>
-            </div>
-          </div>
-
-          <div class="skills-category">
-            <h3>Machine Learning</h3>
-            <div class="skills-list">
+              <span>Exploratory Data Analysis</span>
+              <span>Statistical Analysis</span>
               <span>Scikit-learn</span>
               <span>LightGBM</span>
               <span>SHAP</span>
-              <span>Forecasting</span>
-              <span>Model Evaluation</span>
             </div>
           </div>
 
-          <div class="skills-category">
-            <h3>Business Understanding</h3>
-            <div class="skills-list">
-              <span>Business Analytics</span>
-              <span>KPI Analysis</span>
-              <span>Performance Metrics</span>
-              <span>Financial Reporting</span>
-              <span>Empirical Economics</span>
+          <div class="skill-group">
+            <span class="skill-number">02</span>
+            <h3>Data Preparation & Databases</h3>
+            <div class="skill-items">
+              <span>PostgreSQL</span>
+              <span>BigQuery</span>
+              <span>dbt</span>
+              <span>ETL</span>
+              <span>Data Cleaning</span>
+              <span>Git & GitHub</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <span class="skill-number">03</span>
+            <h3>BI & Reporting</h3>
+            <div class="skill-items">
+              <span>Power BI</span>
+              <span>DAX</span>
+              <span>Excel</span>
+              <span>KPI Reporting</span>
+              <span>Data Visualization</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <span class="skill-number">04</span>
+            <h3>Financial & Business Analysis</h3>
+            <div class="skill-items">
+              <span>Financial Statement Analysis</span>
+              <span>Profitability & Margin Analysis</span>
+              <span>Cash Flow & FCF</span>
+              <span>Working Capital & Liquidity</span>
+              <span>Financial KPIs</span>
+              <span>Variance Analysis</span>
+              <span>Management Reporting</span>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- CONTACT -->
-      <section class="contact" id="contact">
-        <h2>Contact</h2>
-        <p class="section-intro">
-          Feel free to connect with me through GitHub, LinkedIn, or email.
-        </p>
-
-        <div class="contact-links">
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-copy">
+          <div class="section-kicker">CONTACT</div>
+          <h2>Let's connect<span>.</span></h2>
           <p>
-            <strong>GitHub:</strong>
-            <a href="https://github.com/vananhmai-DA" target="_blank">github.com/vananhmai-DA</a>
-          </p>
-
-          <p>
-            <strong>Email:</strong>
-            <a href="mailto:anhmaivan2324@gmail.com">anhmaivan2324@gmail.com</a>
-          </p>
-
-          <p>
-            <strong>LinkedIn:</strong>
-            <a href="https://www.linkedin.com/in/vananhmai" target="_blank">linkedin.com/in/vananhmai</a>
+            I am interested in Data Analyst, Business Intelligence and Financial
+            Data Analyst opportunities. Feel free to get in touch.
           </p>
         </div>
-      </section>
 
+        <div class="contact-actions">
+          <a class="button button-light" href="mailto:anhmaivan2324@gmail.com">
+            Send me an email <span>↗</span>
+          </a>
+          <a
+            class="contact-link"
+            href="https://www.linkedin.com/in/vananhmai"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn <span>↗</span>
+          </a>
+          <a
+            class="contact-link"
+            href="https://github.com/vananhmai-DA"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 VAN ANH MAI</span>
+      <span>BUILT WITH CURIOSITY & DATA</span>
+      <a href="#home">BACK TO TOP ↑</a>
     </div>
-  </div>
-
+  </footer>
 </body>
 </html>
